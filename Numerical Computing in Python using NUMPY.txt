@@ -1,0 +1,43 @@
+Absolutely! Here’s a handy list of some basic operations you can perform using **NumPy**, the powerhouse for numerical computing in Python:
+
+---
+
+### 🔢 **Creating Arrays**
+- `np.array([1, 2, 3])` — Create a 1D array
+- `np.zeros((3, 4))` — Create an array filled with zeros
+- `np.ones((2, 2))` — Array filled with ones
+- `np.eye(3)` — Identity matrix
+- `np.arange(0, 10, 2)` — Array with values from 0 to 8, step of 2
+- `np.linspace(0, 1, 5)` — 5 evenly spaced numbers between 0 and 1
+
+---
+
+### 🧮 **Mathematical Operations**
+- `a + b`, `a - b`, `a * b`, `a / b` — Element-wise operations
+- `np.dot(a, b)` — Dot product of two arrays
+- `np.sum(a)`, `np.mean(a)`, `np.std(a)` — Aggregates
+- `np.exp(a)`, `np.sqrt(a)`, `np.sin(a)` — Element-wise functions
+
+---
+
+### 📐 **Array Manipulation**
+- `a.reshape(2, 3)` — Reshape array
+- `a.flatten()` — Flatten to 1D
+- `a.T` — Transpose
+- `np.concatenate([a, b])` — Concatenate arrays
+
+---
+
+### 🎯 **Indexing, Slicing, and Masking**
+- `a[0]`, `a[:,1]`, `a[1:3]` — Access elements and slices
+- `a[a > 0]` — Boolean masking (filtering)
+
+---
+
+### 🔄 **Random Numbers**
+- `np.random.rand(3, 3)` — Random floats in a 3×3 array
+- `np.random.randint(0, 10, size=(2, 2))` — Random integers between 0 and 9
+
+---
+
+
